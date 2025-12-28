@@ -1,0 +1,52 @@
+name: smart_price_compare
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # --- 1. 圖示與 UI ---
+  cupertino_icons: ^1.0.2
+
+  # --- 2. 相機與權限 ---
+  camera: ^0.10.5
+  permission_handler: ^11.0.1
+
+  # --- 3. 檔案與圖片處理 ---
+  path_provider: ^2.1.1
+  path: ^1.8.3
+  flutter_image_compress: ^2.1.0
+
+  # --- 4. 網路、AI 與爬蟲 ---
+  http: ^1.1.0
+  html: ^0.15.4
+  google_mlkit_image_labeling: ^0.11.0
+  url_launcher: ^6.2.4
+  google_generative_ai: ^0.4.7 # 使用支援舊版 SDK 的版本
+
+  # --- 5. 資料儲存與工具 ---
+  shared_preferences: ^2.2.2   # 用來存 API Key 和歷史紀錄
+  intl: ^0.19.0                # 時間格式化工具
+  # sqflite: ^2.3.0            # (已移除) 因為我們改用 shared_preferences，這行用不到
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+  # ★ 產生 Icon 的套件
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+# ★★★ Icon 設定區塊 (請確保縮排正確) ★★★
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: true
+  image_path: "assets/icon.png" # 請確認你的圖片真的叫 icon.png 且放在 assets 資料夾
+  min_sdk_android: 21
